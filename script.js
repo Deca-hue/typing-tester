@@ -1,3 +1,6 @@
+
+import { inject } from '@vercel/speed-insights/web';
+
 const textToTypeEl = document.getElementById("text-to-type");
 const typingAreaEl = document.getElementById("typing-area");
 const timeEl = document.getElementById("time");
@@ -128,3 +131,5 @@ difficultyEl.addEventListener("change", resetTest);
 
 // Initialize
 fetchRandomText();
+
+inject();
