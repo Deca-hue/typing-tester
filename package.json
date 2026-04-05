@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "A sleek, interactive **Typing Tester** web app that challenges users to measure their typing speed and accuracy in real time.   Built with **HTML**, **Tailwind CSS**, and **JavaScript**, this app is designed to be fast, responsive, and perfect for both fun and productivity tracking.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Deca-hue/typing-tester.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Deca-hue/typing-tester/issues"
+  },
+  "homepage": "https://github.com/Deca-hue/typing-tester#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
